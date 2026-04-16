@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Authentication System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- SIGNUP PAGE -->
+    <div id="signupPage" class="card hidden">
+        <h2>Signup</h2>
+
+        <input type="text" id="signupName" placeholder="Full Name">
+        <input type="email" id="signupEmail" placeholder="Email">
+        <input type="password" id="signupPassword" placeholder="Password">
+        <input type="password" id="signupConfirm" placeholder="Confirm Password">
+
+        <button onclick="signup()">Signup</button>
+
+        <p>Already have an account? 
+            <span onclick="showLogin()">Login</span>
+        </p>
+
+        <p id="signupError" class="error"></p>
+    </div>
+
+    <!-- LOGIN PAGE -->
+    <div id="loginPage" class="card">
+        <h2>Login</h2>
+
+        <input type="email" id="loginEmail" placeholder="Email">
+        <input type="password" id="loginPassword" placeholder="Password">
+
+        <button onclick="login()">Login</button>
+
+        <p>Don't have an account? 
+            <span onclick="showSignup()">Signup</span>
+        </p>
+
+        <p id="loginError" class="error"></p>
+    </div>
+
+    <!-- HOME PAGE (PROTECTED) -->
+    <div id="homePage" class="card hidden">
+        <h2>Home</h2>
+
+        <p id="welcomeText"></p>
+
+        <button onclick="logout()">Logout</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
